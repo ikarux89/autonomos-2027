@@ -270,8 +270,7 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
 /* Results — structured liquidation statement */
 .hero-result {
   background: var(--forest-tint);
-  border: 1px solid var(--forest-border);
-  border-left: 4px solid var(--forest);
+  border: 1.5px solid var(--forest-border);
   color: var(--ink);
   border-radius: 6px;
   padding: 20px 22px;
@@ -315,7 +314,7 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
 
 /* Ledger 2x2 metrics grid — calm, cohesive, tabular */
 .res-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;
+  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 12px; margin-bottom: 16px;
 }
 .res-card {
   border-radius: 6px;
@@ -356,13 +355,11 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
   line-height: 1.5;
   margin-bottom: 18px;
   border: 1px solid var(--ochre-border);
-  border-left: 3px solid var(--ochre);
   background: var(--ochre-tint);
   color: #5C2109;
 }
 .alert-box.ok {
   border-color: var(--forest-border);
-  border-left-color: var(--forest);
   background: var(--forest-tint);
   color: #14532D;
 }
@@ -445,12 +442,13 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
   margin-bottom: 24px;
   color: var(--ink);
 }
-.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.faq-grid { display: flex; flex-direction: column; max-width: 820px; border-top: 1px solid var(--rule); }
 .faq-item {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  padding: 22px 24px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: 20px 0;
 }
 .faq-item h3 {
   font-family: var(--font-serif);
@@ -524,7 +522,6 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
 .callout-seo {
   background: var(--ochre-tint);
   border: 1px solid var(--ochre-border);
-  border-left: 3px solid var(--ochre);
   border-radius: 6px;
   padding: 14px 16px;
   margin: 18px 0;
@@ -604,7 +601,6 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
 .partner-card {
   background: var(--surface);
   border: 1px solid var(--rule-strong);
-  border-left: 3px solid var(--forest);
   border-radius: 8px;
   padding: 22px 26px;
   display: flex;
