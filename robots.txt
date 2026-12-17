@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://autonomos.ordentools.com/sitemap.xml
