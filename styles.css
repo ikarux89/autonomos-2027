@@ -1,13 +1,13 @@
 /* OrdenTools — Warm Studio Design System */
 :root {
-  --paper: #FBF8F1;
-  --paper-alt: #F2ECE0;
+  --paper: #F4F5F7;
+  --paper-alt: #E9ECEF;
   --surface: #FFFFFF;
-  --ink: #161614;
-  --ink-soft: #3B3832;
-  --ink-muted: #5C584F;
-  --rule: #D6CEBE;
-  --rule-strong: #161614;
+  --ink: #111315;
+  --ink-soft: #343A40;
+  --ink-muted: #4E555E;
+  --rule: #CBD2D9;
+  --rule-strong: #111315;
   --forest: #14532D;
   --forest-hover: #0F3F22;
   --forest-tint: #ECFDF3;
@@ -15,11 +15,11 @@
   --ochre: #D9532F;
   --ochre-tint: #FFF2ED;
   --ochre-border: #F5B8A6;
-  --slate-tint: #F2ECE0;
-  --shadow-hard: 3px 3px 0 #161614;
-  --font-serif: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --slate-tint: #E9ECEF;
+  --shadow-hard: 3px 3px 0 #111315;
+  --font-serif: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -668,7 +668,7 @@ select { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 500; }
   border-radius: 0 !important;
   background: #FF4F00 !important;
 }
-.topbar { background: #EBEBE5 !important; border-bottom: 1px solid #CFCFC5 !important; }
+.topbar { background: #E9ECEF !important; border-bottom: 1px solid #CBD2D9 !important; }
 .panel, .card, .kpi-card, .metric-card, .pro-box, .faq-item, .mode-tab, .cta-box {
   border-radius: 0px !important;
   box-shadow: none !important;
