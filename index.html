@@ -12,6 +12,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://autonomos.ordentools.com/" />
   <meta property="og:image" content="https://autonomos.ordentools.com/pack-pro-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:image:alt" content="Calculadora Autónomos España 2027 — IVA 303, IRPF 130 y Tramos RETA" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Calculadora Autónomos España 2027 — IVA 303, IRPF 130 y Tramos RETA" />
   <meta name="twitter:description" content="Calcula gratis tu IVA 303, IRPF 130, cuota RETA 2027 y sueldo neto real." />
@@ -21,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261208a" />
+  <link rel="stylesheet" href="styles.css?v=20261218b" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -72,7 +75,7 @@
     </div>
   </header>
 
-  <div id="ot-en-notice" hidden style="background:#FFF2ED;border-bottom:2px solid #111315;color:#111315;font-family:'Space Grotesk',system-ui,sans-serif;font-size:0.88rem;">
+  <div id="ot-en-notice" hidden style="background:#FFF2ED;border-bottom:2px solid #111315;color:#111315;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:0.88rem;">
     <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;flex-wrap:wrap;">
       <span><strong>Spain-only tool (ES):</strong> This simulator follows Spain's 2027 tax rules and is in Spanish. Looking for English PDF tools? <a href="https://ordentools.com/?lang=en" style="color:#14532D;font-weight:700;text-decoration:underline;">Visit OrdenTools Hub &rarr;</a></span>
       <button type="button" onclick="document.getElementById('ot-en-notice').hidden=true;try{sessionStorage.setItem('ot_en_notice_closed','1')}catch(e){}" aria-label="Dismiss notice" style="background:transparent;border:1.5px solid #111315;border-radius:6px;padding:2px 8px;font-weight:700;cursor:pointer;color:#111315;">&times;</button>
@@ -326,19 +329,19 @@
                 <button type="button" class="eg-tab" data-img="/img/excel_factura_a4.png" data-cap="Generador de Factura A4 listo para exportar a PDF con IVA e IRPF automáticos">Factura A4</button>
               </div>
               <div class="eg-frame">
-                <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Pack Autónomos España 2027 PRO en Excel" loading="lazy" />
+                <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Pack Autónomos España 2027 PRO en Excel" width="1280" height="720" loading="eager" decoding="async" />
               </div>
               <div id="egCap" class="eg-cap">Dashboard Ejecutivo 2027 · 6 KPIs, evolución mensual y previsión trimestral</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;">
-            <figure style="margin:0;">
-              <img src="/img/excel_modelos_303_130.png" alt="Simulador Modelo 303 IVA y Modelo 130 IRPF en Excel" style="width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:4px;" loading="lazy" />
-              <figcaption style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Modelos 303 (IVA) y 130 (IRPF)</figcaption>
-            </figure>
-            <figure style="margin:0;">
-              <img src="/img/excel_tramos_reta.png" alt="Hucha Fiscal y 15 Tramos RETA 2027 en Excel" style="width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:4px;" loading="lazy" />
-              <figcaption style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Hucha Fiscal y 15 Tramos RETA 2027</figcaption>
-            </figure>
-          </div>
+              <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:10px;margin-top:12px;">
+                <figure style="margin:0;">
+                  <img src="/img/excel_modelos_303_130.png" alt="Simulador Modelo 303 IVA y Modelo 130 IRPF en Excel" width="1280" height="720" style="width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:2px;" loading="eager" decoding="async" />
+                  <figcaption style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Modelos 303 (IVA) y 130 (IRPF)</figcaption>
+                </figure>
+                <figure style="margin:0;">
+                  <img src="/img/excel_tramos_reta.png" alt="Hucha Fiscal y 15 Tramos RETA 2027 en Excel" width="1280" height="740" style="width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:2px;" loading="eager" decoding="async" />
+                  <figcaption style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Hucha Fiscal y 15 Tramos RETA 2027</figcaption>
+                </figure>
+              </div>
               <script>
                 (function(){
                   var tabs = document.querySelectorAll('.excel-gallery .eg-tab');
@@ -375,23 +378,23 @@
     <section class="faq-section" id="faq">
       <div class="container">
         <h2>Preguntas frecuentes sobre impuestos de autónomos en España (2027)</h2>
-        <div class="faq-grid">
-          <article class="faq-item">
-            <h3>¿Cómo se calcula el Modelo 303 de IVA?</h3>
+        <div class="faq-list">
+          <details class="faq-entry" open>
+            <summary>¿Cómo se calcula el Modelo 303 de IVA?</summary>
             <p>El Modelo 303 resta el IVA soportado deducible de tus gastos al IVA devengado que has cobrado en tus facturas emitidas durante el trimestre. Si el resultado es negativo, se arrastra y compensa automáticamente en los trimestres siguientes.</p>
-          </article>
-          <article class="faq-item">
-            <h3>¿Qué incluye el cálculo del Modelo 130 de IRPF?</h3>
+          </details>
+          <details class="faq-entry">
+            <summary>¿Qué incluye el cálculo del Modelo 130 de IRPF?</summary>
             <p>Es un pago fraccionado <strong>acumulado</strong> desde el 1 de enero: sobre el rendimiento neto acumulado (ingresos menos gastos deducibles y el 5% de gastos de difícil justificación con tope 2.000 €/año) se aplica el 20% y se restan los pagos de trimestres anteriores y las retenciones IRPF de tus facturas.</p>
-          </article>
-          <article class="faq-item">
-            <h3>¿Cómo funcionan los tramos de cuota de autónomos RETA en 2027?</h3>
+          </details>
+          <details class="faq-entry">
+            <summary>¿Cómo funcionan los tramos de cuota de autónomos RETA en 2027?</summary>
             <p>Para saber tu tramo real, suma tus ingresos anuales, resta los gastos deducibles (sin la propia cuota RETA), aplica una deducción genérica del 7% (3% si eres societario) y divide entre 12. En 2027 el tipo de cotización sube al 31,6% por el incremento del MEI al 1,0%.</p>
-          </article>
-          <article class="faq-item">
-            <h3>¿Puedo usar Excel con el aplazamiento de VeriFactu a 2028?</h3>
+          </details>
+          <details class="faq-entry">
+            <summary>¿Puedo usar Excel con el aplazamiento de VeriFactu a 2028?</summary>
             <p>Sí. Con el <strong>aplazamiento de VeriFactu hasta octubre de 2028</strong>, puedes llevar tranquilamente tu control financiero, tesorería, previsión de impuestos y libros internos en Excel o Google Sheets durante todo 2027 sin pagar cuotas mensuales de software.</p>
-          </article>
+          </details>
         </div>
 
         <div class="guides-block">
