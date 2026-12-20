@@ -323,13 +323,17 @@
           <div class="sc-right">
             <div class="excel-gallery">
               <div class="eg-tabs" role="tablist" aria-label="Capturas reales del Pack Autónomos 2027 PRO">
-                <button type="button" class="eg-tab active" data-img="/img/excel_dashboard.png" data-cap="Dashboard Ejecutivo 2027 · 6 KPIs, evolución mensual y previsión trimestral">Dashboard</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_modelos_303_130.png" data-cap="Simulador Modelo 303 (IVA + 390) y Modelo 130 (IRPF acumulado + Regla 70 %)">Mod. 303 + 130</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_tramos_reta.png" data-cap="Hucha Fiscal Trimestral + 15 Tramos RETA 2027 con alerta de regularización">Tramos RETA 2027</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_factura_a4.png" data-cap="Generador de Factura A4 listo para exportar a PDF con IVA e IRPF automáticos">Factura A4</button>
+                <button type="button" class="eg-tab active" data-img="/img/excel_dashboard.png" data-static="/img/excel_dashboard.png" data-alt="Captura real del Dashboard Ejecutivo del Pack Autónomos España 2027 PRO en Excel" data-cap="Dashboard Ejecutivo 2027 · 6 KPIs, evolución mensual y previsión trimestral">Dashboard</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_modelos_303_130.png" data-static="/img/excel_modelos_303_130.png" data-alt="Captura real del Simulador Modelo 303 IVA y Modelo 130 IRPF en Excel" data-cap="Simulador Modelo 303 (IVA + 390) y Modelo 130 (IRPF acumulado + Regla 70 %)">Mod. 303 + 130</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_tramos_reta.png" data-static="/img/excel_tramos_reta.png" data-alt="Captura real de la Hucha Fiscal y 15 Tramos RETA 2027 en Excel" data-cap="Hucha Fiscal Trimestral + 15 Tramos RETA 2027 con alerta de regularización">Tramos RETA 2027</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_factura_a4.png" data-static="/img/excel_factura_a4.png" data-alt="Captura real del Generador de Factura A4 en Excel con IVA e IRPF automáticos" data-cap="Generador de Factura A4 listo para exportar a PDF con IVA e IRPF automáticos">Factura A4</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_pack_demo.gif" data-static="/img/excel_dashboard.png" data-alt="Recorrido animado por las pestañas reales del Pack Autónomos 2027 PRO en Excel: Dashboard, Modelos 303/130, Tramos RETA y Factura A4" data-cap="Vista rápida (GIF) · 4 pestañas clave del libro Excel (respeta reducción de movimiento)">Vista rápida (GIF)</button>
               </div>
               <div class="eg-frame">
-                <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Pack Autónomos España 2027 PRO en Excel" width="1280" height="720" loading="eager" decoding="async" />
+                <picture>
+                  <source id="egReducedSrc" media="(prefers-reduced-motion: reduce)" srcset="/img/excel_dashboard.png" />
+                  <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Dashboard Ejecutivo del Pack Autónomos España 2027 PRO en Excel" width="1280" height="720" loading="eager" decoding="async" />
+                </picture>
               </div>
               <div id="egCap" class="eg-cap">Dashboard Ejecutivo 2027 · 6 KPIs, evolución mensual y previsión trimestral</div>
               <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:10px;margin-top:12px;">
@@ -346,12 +350,15 @@
                 (function(){
                   var tabs = document.querySelectorAll('.excel-gallery .eg-tab');
                   var img = document.getElementById('egMainImg');
+                  var reducedSrc = document.getElementById('egReducedSrc');
                   var cap = document.getElementById('egCap');
                   tabs.forEach(function(btn){
                     btn.addEventListener('click', function(){
                       tabs.forEach(function(b){ b.classList.remove('active'); });
                       btn.classList.add('active');
                       img.src = btn.getAttribute('data-img');
+                      if (btn.getAttribute('data-alt')) img.alt = btn.getAttribute('data-alt');
+                      if (reducedSrc) reducedSrc.srcset = btn.getAttribute('data-static') || btn.getAttribute('data-img');
                       cap.textContent = btn.getAttribute('data-cap');
                     });
                   });
