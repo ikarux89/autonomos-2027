@@ -1,7 +1,7 @@
 // =========================================================================
 // CONFIGURA AQUÍ TUS ENLACES DE GUMROAD ANTES DE PUBLICAR LA WEB
 // =========================================================================
-const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-autonomos-2027-pro/PRO20?wanted=true';
+const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-autonomos-2027-pro?wanted=true';
 const GUMROAD_LITE_URL = 'https://ordentools.gumroad.com/l/calculadora-autonomos-2027-lite';
 
 // Tramos oficiales RETA (Tipo 2027 = 31,6% incluyendo MEI 1,0%)
@@ -251,7 +251,7 @@ function bindPair(inputId, rangeId) {
 
 if (typeof document !== 'undefined') {
   document.addEventListener('DOMContentLoaded', () => {
-    // Preserve HTML hrefs (with ?wanted=true, PRO20 and per-placement UTMs); only fallback if empty
+    // Preserve HTML hrefs (with ?wanted=true and per-placement UTMs); only fallback if empty
     ['btnProTop', 'btnProMain'].forEach((id) => {
       const el = $(id);
       if (el && !el.getAttribute('href')) el.href = GUMROAD_PRO_URL;
