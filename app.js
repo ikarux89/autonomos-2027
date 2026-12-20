@@ -1,8 +1,8 @@
 // =========================================================================
 // CONFIGURA AQUÍ TUS ENLACES DE GUMROAD ANTES DE PUBLICAR LA WEB
 // =========================================================================
-const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-autonomos-2027-pro?wanted=true';
-const GUMROAD_LITE_URL = 'https://ordentools.gumroad.com/l/calculadora-autonomos-2027-lite';
+const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-autonomos-2027-pro?wanted=true&utm_source=web&utm_medium=cta&utm_campaign=autonomos';
+const GUMROAD_LITE_URL = 'https://ordentools.gumroad.com/l/calculadora-autonomos-2027-lite?utm_source=web&utm_medium=cta&utm_campaign=autonomos&utm_content=lite';
 
 // Tramos oficiales RETA (Tipo 2027 = 31,6% incluyendo MEI 1,0%)
 const RETA_TIPO_2027 = 0.316;
