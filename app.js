@@ -73,8 +73,8 @@ function computeAutonomoTaxes({
   let cuotaRetaMes = tramoOficial.cuota;
   let retaLabel = `${tramoOficial.name} · Base mín.`;
   if (cuotaModo === 'tarifa_plana') {
-    cuotaRetaMes = 80;
-    retaLabel = `Tarifa Plana (Tu tramo real sería ${fmtEUR(tramoOficial.cuota)}/mes)`;
+    cuotaRetaMes = 89.51;
+    retaLabel = `Tarifa Plana 2027 (80 € + MEI 1 % · Tu tramo real sería ${fmtEUR(tramoOficial.cuota)}/mes)`;
   } else if (cuotaModo === 'manual') {
     cuotaRetaMes = Math.max(0, Number(cuotaManual) || 0);
     retaLabel = `Manual (Tramo oficial 2027: ${fmtEUR(tramoOficial.cuota)}/mes)`;
