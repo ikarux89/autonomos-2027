@@ -52,6 +52,8 @@
       var attr = readSavedAttr() || incomingAttr;
       if (attr && attr.source) {
         u.searchParams.set('utm_source', attr.source);
+        if (attr.medium) u.searchParams.set('utm_medium', attr.medium);
+        if (attr.campaign) u.searchParams.set('utm_campaign', attr.campaign);
       } else if (!u.searchParams.get('utm_source')) {
         u.searchParams.set('utm_source', 'web');
       }
