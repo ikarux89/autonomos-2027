@@ -1,0 +1,16 @@
+# Calculadora y Guías Autónomos España 2027 (OrdenTools)
+
+> Simulador fiscal gratuito sin registro para autónomos en España 2027: IVA (Modelo 303), IRPF (Modelo 130 con Regla del 70 %), 15 tramos oficiales de cuota RETA 2027 (31,6 % con MEI 1,0 %) y sueldo neto mensual real. Pack PRO Excel + Google Sheets (24 € + IVA, pago único, garantía 14 días).
+
+- Web principal: https://autonomos.ordentools.com/
+- Estudio matriz (`llms.txt`): https://ordentools.com/llms.txt
+- Contacto: hola@ordentools.com
+- Actualizado: 2026-12-25
+
+## URLs canónicas
+- Simulador Autónomos España 2027: https://autonomos.ordentools.com/
+- Guía Anual Autónomos 2027 (alta 036/RETA, Tarifa Plana 80 €, calendario 1T–4T): https://autonomos.ordentools.com/guia-anual-autonomos-2027.html
+- Tabla 15 tramos cuota RETA 2027: https://autonomos.ordentools.com/tramos-cuota-autonomos-2027.html
+- IVA anual / franquicia < 85.000 € en España: https://autonomos.ordentools.com/iva-anual-autonomos-85000.html
+- Gastos de difícil justificación (5 % al 10 %, tope 2.000 €/3.000 €): https://autonomos.ordentools.com/gastos-dificil-justificacion-10.html
+- Sitemap: https://autonomos.ordentools.com/sitemap.xml
