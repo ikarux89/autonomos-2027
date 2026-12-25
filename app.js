@@ -185,7 +185,9 @@ function calculate() {
   $('resAnualNeto').textContent = r.aplicaExencion130
     ? `Equivale a ${fmtEUR(r.limpioAnual)}/año antes de la regularización de la Renta anual`
     : `Equivale a ${fmtEUR(r.limpioAnual)} limpios al año tras gastos, RETA e IRPF adelantado`;
-  $('resIvaTrim').textContent = fmtEUR(r.mod303Trim);
+  $('resIvaTrim').textContent = r.mod303Trim < 0
+    ? `${fmtEUR(r.mod303Trim)} (a compensar)`
+    : fmtEUR(r.mod303Trim);
   $('resIrpf130Trim').textContent = fmtEUR(r.mod130Trim);
   $('resHuchaTrim').textContent = fmtEUR(r.huchaTrim);
   $('resRetaMes').textContent = `${fmtEUR(r.cuotaRetaMes)}/mes`;
@@ -239,12 +241,15 @@ function calculate() {
 
 // Wire sliders <-> inputs
 function bindPair(inputId, rangeId) {
-  $(inputId).addEventListener('input', () => {
-    $(rangeId).value = $(inputId).value;
+  const inp = $(inputId);
+  const rng = $(rangeId);
+  if (!inp || !rng) return;
+  inp.addEventListener('input', () => {
+    if (inp.value !== '') rng.value = inp.value;
     calculate();
   });
-  $(rangeId).addEventListener('input', () => {
-    $(inputId).value = $(rangeId).value;
+  rng.addEventListener('input', () => {
+    inp.value = rng.value;
     calculate();
   });
 }
