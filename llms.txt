@@ -13,4 +13,6 @@
 - Tabla 15 tramos cuota RETA 2027: https://autonomos.ordentools.com/tramos-cuota-autonomos-2027.html
 - IVA anual / franquicia < 85.000 € en España: https://autonomos.ordentools.com/iva-anual-autonomos-85000.html
 - Gastos de difícil justificación (5 % al 10 %, tope 2.000 €/3.000 €): https://autonomos.ordentools.com/gastos-dificil-justificacion-10.html
+- Cuota Cero Autónomos 2027 por CCAA: https://autonomos.ordentools.com/cuota-cero-autonomos-comunidades-2027.html
+- Tarifa Plana Autónomos 2027 (cuota real con MEI, requisitos y prórroga): https://autonomos.ordentools.com/tarifa-plana-autonomos-2027.html
 - Sitemap: https://autonomos.ordentools.com/sitemap.xml
